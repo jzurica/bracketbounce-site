@@ -1,0 +1,1504 @@
+{
+  "schemaVersion": 1,
+  "weekId": "2027-W11",
+  "kind": "weekly",
+  "title": "Week of Mar 15",
+  "weekStart": "2027-03-15T04:00:00Z",
+  "weekEnd": "2027-03-22T04:00:00Z",
+  "generatedAt": "2026-12-07T18:15:12Z",
+  "source": "espn-scoreboard",
+  "windows": [
+    {
+      "name": "First Round",
+      "start": "2027-03-15T04:00:00Z",
+      "end": "2027-03-17T04:00:00Z",
+      "settlesLabel": "Tue night",
+      "gameCount": 15,
+      "teams": [
+        "ATL",
+        "BKN",
+        "BOS",
+        "CHA",
+        "CHI",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GSW",
+        "HOU",
+        "IND",
+        "LAC",
+        "LAL",
+        "MEM",
+        "MIL",
+        "MIN",
+        "NOP",
+        "NYK",
+        "OKC",
+        "ORL",
+        "PHI",
+        "PHX",
+        "POR",
+        "SAC",
+        "SAS",
+        "TOR",
+        "WAS"
+      ]
+    },
+    {
+      "name": "Second Round",
+      "start": "2027-03-17T04:00:00Z",
+      "end": "2027-03-19T04:00:00Z",
+      "settlesLabel": "Thu night",
+      "gameCount": 17,
+      "teams": [
+        "ATL",
+        "BKN",
+        "BOS",
+        "CHA",
+        "CHI",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GSW",
+        "HOU",
+        "IND",
+        "LAC",
+        "LAL",
+        "MEM",
+        "MIA",
+        "MIL",
+        "MIN",
+        "NOP",
+        "NYK",
+        "OKC",
+        "ORL",
+        "PHI",
+        "PHX",
+        "POR",
+        "SAC",
+        "SAS",
+        "TOR",
+        "UTA",
+        "WAS"
+      ]
+    },
+    {
+      "name": "Semifinal",
+      "start": "2027-03-19T04:00:00Z",
+      "end": "2027-03-22T04:00:00Z",
+      "settlesLabel": "Sun night",
+      "gameCount": 20,
+      "teams": [
+        "ATL",
+        "BKN",
+        "BOS",
+        "CHA",
+        "CHI",
+        "CLE",
+        "DAL",
+        "DEN",
+        "DET",
+        "GSW",
+        "HOU",
+        "IND",
+        "LAC",
+        "LAL",
+        "MEM",
+        "MIA",
+        "MIL",
+        "NOP",
+        "NYK",
+        "OKC",
+        "ORL",
+        "PHI",
+        "PHX",
+        "POR",
+        "SAC",
+        "SAS",
+        "TOR",
+        "UTA",
+        "WAS"
+      ]
+    }
+  ],
+  "qualifiers": [
+    "ATL",
+    "BKN",
+    "BOS",
+    "CHA",
+    "CHI",
+    "CLE",
+    "DAL",
+    "DEN",
+    "DET",
+    "GSW",
+    "HOU",
+    "IND",
+    "LAC",
+    "LAL",
+    "MEM",
+    "MIL",
+    "NOP",
+    "NYK",
+    "OKC",
+    "ORL",
+    "PHI",
+    "PHX",
+    "POR",
+    "SAC",
+    "SAS",
+    "TOR",
+    "WAS"
+  ],
+  "firstRound": [
+    {
+      "slot": 0,
+      "seeds": [
+        1,
+        16
+      ],
+      "gameId": "401910744",
+      "away": "CHA",
+      "home": "OKC",
+      "startTime": "2027-03-17T00:00:00Z"
+    },
+    {
+      "slot": 1,
+      "seeds": [
+        8,
+        9
+      ],
+      "gameId": "401910746",
+      "away": "CLE",
+      "home": "GSW",
+      "startTime": "2027-03-17T02:00:00Z"
+    },
+    {
+      "slot": 2,
+      "seeds": [
+        5,
+        12
+      ],
+      "gameId": "401910740",
+      "away": "SAC",
+      "home": "BOS",
+      "startTime": "2027-03-16T23:30:00Z"
+    },
+    {
+      "slot": 3,
+      "seeds": [
+        4,
+        13
+      ],
+      "gameId": "401910745",
+      "away": "SAS",
+      "home": "HOU",
+      "startTime": "2027-03-17T00:30:00Z"
+    },
+    {
+      "slot": 4,
+      "seeds": [
+        6,
+        11
+      ],
+      "gameId": "401910748",
+      "away": "DEN",
+      "home": "LAC",
+      "startTime": "2027-03-17T03:00:00Z"
+    },
+    {
+      "slot": 5,
+      "seeds": [
+        3,
+        14
+      ],
+      "gameId": "401910734",
+      "away": "TOR",
+      "home": "PHI",
+      "startTime": "2027-03-15T23:00:00Z"
+    },
+    {
+      "slot": 6,
+      "seeds": [
+        7,
+        10
+      ],
+      "gameId": "401910747",
+      "away": "LAL",
+      "home": "POR",
+      "startTime": "2027-03-17T02:00:00Z"
+    },
+    {
+      "slot": 7,
+      "seeds": [
+        2,
+        15
+      ],
+      "gameId": "401910741",
+      "away": "DET",
+      "home": "IND",
+      "startTime": "2027-03-17T00:00:00Z"
+    }
+  ],
+  "standings": [
+    {
+      "team": {
+        "code": "ATL",
+        "name": "ATL"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "BKN",
+        "name": "BKN"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "BOS",
+        "name": "BOS"
+      },
+      "wins": 0,
+      "losses": 1
+    },
+    {
+      "team": {
+        "code": "CHA",
+        "name": "CHA"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "CHI",
+        "name": "CHI"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "CLE",
+        "name": "CLE"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "DAL",
+        "name": "DAL"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "DEN",
+        "name": "DEN"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "DET",
+        "name": "DET"
+      },
+      "wins": 1,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "GSW",
+        "name": "GSW"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "HOU",
+        "name": "HOU"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "IND",
+        "name": "IND"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "LAC",
+        "name": "LAC"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "LAL",
+        "name": "LAL"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "MEM",
+        "name": "MEM"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "MIA",
+        "name": "MIA"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "MIL",
+        "name": "MIL"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "MIN",
+        "name": "MIN"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "NOP",
+        "name": "NOP"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "NYK",
+        "name": "NYK"
+      },
+      "wins": 0,
+      "losses": 1
+    },
+    {
+      "team": {
+        "code": "OKC",
+        "name": "OKC"
+      },
+      "wins": 1,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "ORL",
+        "name": "ORL"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "PHI",
+        "name": "PHI"
+      },
+      "wins": 1,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "PHX",
+        "name": "PHX"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "POR",
+        "name": "POR"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "SAC",
+        "name": "SAC"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "SAS",
+        "name": "SAS"
+      },
+      "wins": 0,
+      "losses": 1
+    },
+    {
+      "team": {
+        "code": "TOR",
+        "name": "TOR"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "UTA",
+        "name": "UTA"
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "team": {
+        "code": "WAS",
+        "name": "WAS"
+      },
+      "wins": 0,
+      "losses": 0
+    }
+  ],
+  "seeds": [
+    {
+      "seed": 1,
+      "standing": {
+        "team": {
+          "code": "OKC",
+          "name": "OKC"
+        },
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 2,
+      "standing": {
+        "team": {
+          "code": "DET",
+          "name": "DET"
+        },
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 3,
+      "standing": {
+        "team": {
+          "code": "PHI",
+          "name": "PHI"
+        },
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 4,
+      "standing": {
+        "team": {
+          "code": "SAS",
+          "name": "SAS"
+        },
+        "wins": 0,
+        "losses": 1
+      }
+    },
+    {
+      "seed": 5,
+      "standing": {
+        "team": {
+          "code": "BOS",
+          "name": "BOS"
+        },
+        "wins": 0,
+        "losses": 1
+      }
+    },
+    {
+      "seed": 6,
+      "standing": {
+        "team": {
+          "code": "DEN",
+          "name": "DEN"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 7,
+      "standing": {
+        "team": {
+          "code": "LAL",
+          "name": "LAL"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 8,
+      "standing": {
+        "team": {
+          "code": "CLE",
+          "name": "CLE"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 9,
+      "standing": {
+        "team": {
+          "code": "GSW",
+          "name": "GSW"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 10,
+      "standing": {
+        "team": {
+          "code": "POR",
+          "name": "POR"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 11,
+      "standing": {
+        "team": {
+          "code": "LAC",
+          "name": "LAC"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 12,
+      "standing": {
+        "team": {
+          "code": "SAC",
+          "name": "SAC"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 13,
+      "standing": {
+        "team": {
+          "code": "HOU",
+          "name": "HOU"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 14,
+      "standing": {
+        "team": {
+          "code": "TOR",
+          "name": "TOR"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 15,
+      "standing": {
+        "team": {
+          "code": "IND",
+          "name": "IND"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 16,
+      "standing": {
+        "team": {
+          "code": "CHA",
+          "name": "CHA"
+        },
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  ],
+  "games": [
+    {
+      "id": "401910734",
+      "away": {
+        "code": "TOR",
+        "name": "TOR"
+      },
+      "home": {
+        "code": "PHI",
+        "name": "PHI"
+      },
+      "startTime": "2027-03-15T23:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910735",
+      "away": {
+        "code": "IND",
+        "name": "IND"
+      },
+      "home": {
+        "code": "BKN",
+        "name": "BKN"
+      },
+      "startTime": "2027-03-15T23:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910736",
+      "away": {
+        "code": "ORL",
+        "name": "ORL"
+      },
+      "home": {
+        "code": "CHI",
+        "name": "CHI"
+      },
+      "startTime": "2027-03-16T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910737",
+      "away": {
+        "code": "PHX",
+        "name": "PHX"
+      },
+      "home": {
+        "code": "MEM",
+        "name": "MEM"
+      },
+      "startTime": "2027-03-16T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910738",
+      "away": {
+        "code": "ATL",
+        "name": "ATL"
+      },
+      "home": {
+        "code": "DAL",
+        "name": "DAL"
+      },
+      "startTime": "2027-03-16T01:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910739",
+      "away": {
+        "code": "NYK",
+        "name": "NYK"
+      },
+      "home": {
+        "code": "WAS",
+        "name": "WAS"
+      },
+      "startTime": "2027-03-16T23:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910740",
+      "away": {
+        "code": "SAC",
+        "name": "SAC"
+      },
+      "home": {
+        "code": "BOS",
+        "name": "BOS"
+      },
+      "startTime": "2027-03-16T23:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910741",
+      "away": {
+        "code": "DET",
+        "name": "DET"
+      },
+      "home": {
+        "code": "IND",
+        "name": "IND"
+      },
+      "startTime": "2027-03-17T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910742",
+      "away": {
+        "code": "ORL",
+        "name": "ORL"
+      },
+      "home": {
+        "code": "MIL",
+        "name": "MIL"
+      },
+      "startTime": "2027-03-17T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910743",
+      "away": {
+        "code": "MIN",
+        "name": "MIN"
+      },
+      "home": {
+        "code": "NOP",
+        "name": "NOP"
+      },
+      "startTime": "2027-03-17T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910744",
+      "away": {
+        "code": "CHA",
+        "name": "CHA"
+      },
+      "home": {
+        "code": "OKC",
+        "name": "OKC"
+      },
+      "startTime": "2027-03-17T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910745",
+      "away": {
+        "code": "SAS",
+        "name": "SAS"
+      },
+      "home": {
+        "code": "HOU",
+        "name": "HOU"
+      },
+      "startTime": "2027-03-17T00:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910746",
+      "away": {
+        "code": "CLE",
+        "name": "CLE"
+      },
+      "home": {
+        "code": "GSW",
+        "name": "GSW"
+      },
+      "startTime": "2027-03-17T02:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910747",
+      "away": {
+        "code": "LAL",
+        "name": "LAL"
+      },
+      "home": {
+        "code": "POR",
+        "name": "POR"
+      },
+      "startTime": "2027-03-17T02:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910748",
+      "away": {
+        "code": "DEN",
+        "name": "DEN"
+      },
+      "home": {
+        "code": "LAC",
+        "name": "LAC"
+      },
+      "startTime": "2027-03-17T03:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910749",
+      "away": {
+        "code": "CHI",
+        "name": "CHI"
+      },
+      "home": {
+        "code": "PHI",
+        "name": "PHI"
+      },
+      "startTime": "2027-03-17T23:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910750",
+      "away": {
+        "code": "SAC",
+        "name": "SAC"
+      },
+      "home": {
+        "code": "NYK",
+        "name": "NYK"
+      },
+      "startTime": "2027-03-17T23:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910751",
+      "away": {
+        "code": "DAL",
+        "name": "DAL"
+      },
+      "home": {
+        "code": "OKC",
+        "name": "OKC"
+      },
+      "startTime": "2027-03-17T23:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910752",
+      "away": {
+        "code": "BKN",
+        "name": "BKN"
+      },
+      "home": {
+        "code": "HOU",
+        "name": "HOU"
+      },
+      "startTime": "2027-03-18T00:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910753",
+      "away": {
+        "code": "ATL",
+        "name": "ATL"
+      },
+      "home": {
+        "code": "UTA",
+        "name": "UTA"
+      },
+      "startTime": "2027-03-18T01:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910754",
+      "away": {
+        "code": "MEM",
+        "name": "MEM"
+      },
+      "home": {
+        "code": "GSW",
+        "name": "GSW"
+      },
+      "startTime": "2027-03-18T02:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910755",
+      "away": {
+        "code": "PHX",
+        "name": "PHX"
+      },
+      "home": {
+        "code": "LAL",
+        "name": "LAL"
+      },
+      "startTime": "2027-03-18T02:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910756",
+      "away": {
+        "code": "MIA",
+        "name": "MIA"
+      },
+      "home": {
+        "code": "POR",
+        "name": "POR"
+      },
+      "startTime": "2027-03-18T02:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910757",
+      "away": {
+        "code": "TOR",
+        "name": "TOR"
+      },
+      "home": {
+        "code": "IND",
+        "name": "IND"
+      },
+      "startTime": "2027-03-18T23:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910758",
+      "away": {
+        "code": "PHI",
+        "name": "PHI"
+      },
+      "home": {
+        "code": "WAS",
+        "name": "WAS"
+      },
+      "startTime": "2027-03-18T23:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910759",
+      "away": {
+        "code": "ORL",
+        "name": "ORL"
+      },
+      "home": {
+        "code": "BOS",
+        "name": "BOS"
+      },
+      "startTime": "2027-03-18T23:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910760",
+      "away": {
+        "code": "DET",
+        "name": "DET"
+      },
+      "home": {
+        "code": "MIL",
+        "name": "MIL"
+      },
+      "startTime": "2027-03-19T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910761",
+      "away": {
+        "code": "CHA",
+        "name": "CHA"
+      },
+      "home": {
+        "code": "NOP",
+        "name": "NOP"
+      },
+      "startTime": "2027-03-19T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910762",
+      "away": {
+        "code": "BKN",
+        "name": "BKN"
+      },
+      "home": {
+        "code": "SAS",
+        "name": "SAS"
+      },
+      "startTime": "2027-03-19T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910763",
+      "away": {
+        "code": "CLE",
+        "name": "CLE"
+      },
+      "home": {
+        "code": "DEN",
+        "name": "DEN"
+      },
+      "startTime": "2027-03-19T01:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910764",
+      "away": {
+        "code": "MIN",
+        "name": "MIN"
+      },
+      "home": {
+        "code": "UTA",
+        "name": "UTA"
+      },
+      "startTime": "2027-03-19T01:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910765",
+      "away": {
+        "code": "MEM",
+        "name": "MEM"
+      },
+      "home": {
+        "code": "LAC",
+        "name": "LAC"
+      },
+      "startTime": "2027-03-19T02:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910766",
+      "away": {
+        "code": "SAC",
+        "name": "SAC"
+      },
+      "home": {
+        "code": "TOR",
+        "name": "TOR"
+      },
+      "startTime": "2027-03-19T23:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910767",
+      "away": {
+        "code": "HOU",
+        "name": "HOU"
+      },
+      "home": {
+        "code": "NOP",
+        "name": "NOP"
+      },
+      "startTime": "2027-03-20T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910768",
+      "away": {
+        "code": "DAL",
+        "name": "DAL"
+      },
+      "home": {
+        "code": "SAS",
+        "name": "SAS"
+      },
+      "startTime": "2027-03-20T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910769",
+      "away": {
+        "code": "POR",
+        "name": "POR"
+      },
+      "home": {
+        "code": "GSW",
+        "name": "GSW"
+      },
+      "startTime": "2027-03-20T02:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910770",
+      "away": {
+        "code": "ATL",
+        "name": "ATL"
+      },
+      "home": {
+        "code": "LAL",
+        "name": "LAL"
+      },
+      "startTime": "2027-03-20T02:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910771",
+      "away": {
+        "code": "MIA",
+        "name": "MIA"
+      },
+      "home": {
+        "code": "PHX",
+        "name": "PHX"
+      },
+      "startTime": "2027-03-20T02:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910772",
+      "away": {
+        "code": "WAS",
+        "name": "WAS"
+      },
+      "home": {
+        "code": "NYK",
+        "name": "NYK"
+      },
+      "startTime": "2027-03-20T17:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910773",
+      "away": {
+        "code": "DEN",
+        "name": "DEN"
+      },
+      "home": {
+        "code": "ORL",
+        "name": "ORL"
+      },
+      "startTime": "2027-03-20T23:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910774",
+      "away": {
+        "code": "CHI",
+        "name": "CHI"
+      },
+      "home": {
+        "code": "CLE",
+        "name": "CLE"
+      },
+      "startTime": "2027-03-20T23:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910775",
+      "away": {
+        "code": "CHA",
+        "name": "CHA"
+      },
+      "home": {
+        "code": "DET",
+        "name": "DET"
+      },
+      "startTime": "2027-03-21T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910776",
+      "away": {
+        "code": "OKC",
+        "name": "OKC"
+      },
+      "home": {
+        "code": "MEM",
+        "name": "MEM"
+      },
+      "startTime": "2027-03-21T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910777",
+      "away": {
+        "code": "IND",
+        "name": "IND"
+      },
+      "home": {
+        "code": "MIL",
+        "name": "MIL"
+      },
+      "startTime": "2027-03-21T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910778",
+      "away": {
+        "code": "ATL",
+        "name": "ATL"
+      },
+      "home": {
+        "code": "LAC",
+        "name": "LAC"
+      },
+      "startTime": "2027-03-21T02:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910779",
+      "away": {
+        "code": "NOP",
+        "name": "NOP"
+      },
+      "home": {
+        "code": "BOS",
+        "name": "BOS"
+      },
+      "startTime": "2027-03-21T19:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910780",
+      "away": {
+        "code": "SAC",
+        "name": "SAC"
+      },
+      "home": {
+        "code": "BKN",
+        "name": "BKN"
+      },
+      "startTime": "2027-03-21T19:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910781",
+      "away": {
+        "code": "TOR",
+        "name": "TOR"
+      },
+      "home": {
+        "code": "UTA",
+        "name": "UTA"
+      },
+      "startTime": "2027-03-21T21:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910782",
+      "away": {
+        "code": "POR",
+        "name": "POR"
+      },
+      "home": {
+        "code": "PHX",
+        "name": "PHX"
+      },
+      "startTime": "2027-03-21T21:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910783",
+      "away": {
+        "code": "DEN",
+        "name": "DEN"
+      },
+      "home": {
+        "code": "MIA",
+        "name": "MIA"
+      },
+      "startTime": "2027-03-21T22:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910784",
+      "away": {
+        "code": "SAS",
+        "name": "SAS"
+      },
+      "home": {
+        "code": "PHI",
+        "name": "PHI"
+      },
+      "startTime": "2027-03-21T23:30:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910785",
+      "away": {
+        "code": "DAL",
+        "name": "DAL"
+      },
+      "home": {
+        "code": "LAL",
+        "name": "LAL"
+      },
+      "startTime": "2027-03-22T02:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    }
+  ],
+  "flags": [
+    "SEEDS_PROVISIONAL (records as of build time; reseed Monday)"
+  ],
+  "ok": true,
+  "outcome": "contest"
+}
