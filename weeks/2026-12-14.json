@@ -5,7 +5,7 @@
   "title": "Week of Dec 14",
   "weekStart": "2026-12-14T05:00:00Z",
   "weekEnd": "2026-12-21T05:00:00Z",
-  "generatedAt": "2026-12-07T18:15:12Z",
+  "generatedAt": "2026-12-14T10:43:37Z",
   "source": "espn-scoreboard",
   "windows": [
     {
@@ -155,10 +155,10 @@
         1,
         16
       ],
-      "gameId": "401910105",
-      "away": "BKN",
-      "home": "DET",
-      "startTime": "2026-12-15T00:00:00Z"
+      "gameId": "401910114",
+      "away": "NOP",
+      "home": "LAL",
+      "startTime": "2026-12-15T03:00:00Z"
     },
     {
       "slot": 1,
@@ -166,10 +166,10 @@
         8,
         9
       ],
-      "gameId": "401910104",
-      "away": "TOR",
-      "home": "CHA",
-      "startTime": "2026-12-15T00:00:00Z"
+      "gameId": "401910112",
+      "away": "ATL",
+      "home": "PHX",
+      "startTime": "2026-12-15T02:00:00Z"
     },
     {
       "slot": 2,
@@ -177,10 +177,10 @@
         5,
         12
       ],
-      "gameId": "401910114",
-      "away": "NOP",
-      "home": "LAL",
-      "startTime": "2026-12-15T03:00:00Z"
+      "gameId": "401910110",
+      "away": "GSW",
+      "home": "MEM",
+      "startTime": "2026-12-15T01:00:00Z"
     },
     {
       "slot": 3,
@@ -188,10 +188,10 @@
         4,
         13
       ],
-      "gameId": "401910116",
-      "away": "DEN",
-      "home": "POR",
-      "startTime": "2026-12-16T04:00:00Z"
+      "gameId": "401910111",
+      "away": "NYK",
+      "home": "HOU",
+      "startTime": "2026-12-15T01:30:00Z"
     },
     {
       "slot": 4,
@@ -199,10 +199,10 @@
         6,
         11
       ],
-      "gameId": "401910111",
-      "away": "NYK",
-      "home": "HOU",
-      "startTime": "2026-12-15T01:30:00Z"
+      "gameId": "401910105",
+      "away": "BKN",
+      "home": "DET",
+      "startTime": "2026-12-15T00:00:00Z"
     },
     {
       "slot": 5,
@@ -221,10 +221,10 @@
         7,
         10
       ],
-      "gameId": "401910112",
-      "away": "ATL",
-      "home": "PHX",
-      "startTime": "2026-12-15T02:00:00Z"
+      "gameId": "401910116",
+      "away": "DEN",
+      "home": "POR",
+      "startTime": "2026-12-16T04:00:00Z"
     },
     {
       "slot": 7,
@@ -244,240 +244,240 @@
         "code": "ATL",
         "name": "ATL"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 7,
+      "losses": 4
     },
     {
       "team": {
         "code": "BKN",
         "name": "BKN"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 2,
+      "losses": 8
     },
     {
       "team": {
         "code": "BOS",
         "name": "BOS"
       },
-      "wins": 0,
-      "losses": 1
+      "wins": 8,
+      "losses": 2
     },
     {
       "team": {
         "code": "CHA",
         "name": "CHA"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 3,
+      "losses": 7
     },
     {
       "team": {
         "code": "CHI",
         "name": "CHI"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 1,
+      "losses": 8
     },
     {
       "team": {
         "code": "CLE",
         "name": "CLE"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 5,
+      "losses": 5
     },
     {
       "team": {
         "code": "DAL",
         "name": "DAL"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 6,
+      "losses": 4
     },
     {
       "team": {
         "code": "DEN",
         "name": "DEN"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 5,
+      "losses": 3
     },
     {
       "team": {
         "code": "DET",
         "name": "DET"
       },
-      "wins": 1,
-      "losses": 0
+      "wins": 6,
+      "losses": 3
     },
     {
       "team": {
         "code": "GSW",
         "name": "GSW"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 7,
+      "losses": 3
     },
     {
       "team": {
         "code": "HOU",
         "name": "HOU"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 7,
+      "losses": 3
     },
     {
       "team": {
         "code": "IND",
         "name": "IND"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 3,
+      "losses": 7
     },
     {
       "team": {
         "code": "LAC",
         "name": "LAC"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 2,
+      "losses": 7
     },
     {
       "team": {
         "code": "LAL",
         "name": "LAL"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 9,
+      "losses": 2
     },
     {
       "team": {
         "code": "MEM",
         "name": "MEM"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 6,
+      "losses": 3
     },
     {
       "team": {
         "code": "MIA",
         "name": "MIA"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 4,
+      "losses": 6
     },
     {
       "team": {
         "code": "MIL",
         "name": "MIL"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 1,
+      "losses": 9
     },
     {
       "team": {
         "code": "MIN",
         "name": "MIN"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 8,
+      "losses": 3
     },
     {
       "team": {
         "code": "NOP",
         "name": "NOP"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 4,
+      "losses": 6
     },
     {
       "team": {
         "code": "NYK",
         "name": "NYK"
       },
-      "wins": 0,
-      "losses": 1
+      "wins": 5,
+      "losses": 4
     },
     {
       "team": {
         "code": "OKC",
         "name": "OKC"
       },
-      "wins": 1,
-      "losses": 0
+      "wins": 8,
+      "losses": 2
     },
     {
       "team": {
         "code": "ORL",
         "name": "ORL"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 2,
+      "losses": 7
     },
     {
       "team": {
         "code": "PHI",
         "name": "PHI"
       },
-      "wins": 1,
-      "losses": 0
+      "wins": 9,
+      "losses": 2
     },
     {
       "team": {
         "code": "PHX",
         "name": "PHX"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 3,
+      "losses": 5
     },
     {
       "team": {
         "code": "POR",
         "name": "POR"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 6,
+      "losses": 3
     },
     {
       "team": {
         "code": "SAC",
         "name": "SAC"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 1,
+      "losses": 9
     },
     {
       "team": {
         "code": "SAS",
         "name": "SAS"
       },
-      "wins": 0,
-      "losses": 1
+      "wins": 8,
+      "losses": 2
     },
     {
       "team": {
         "code": "TOR",
         "name": "TOR"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 5,
+      "losses": 4
     },
     {
       "team": {
         "code": "UTA",
         "name": "UTA"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 1,
+      "losses": 9
     },
     {
       "team": {
         "code": "WAS",
         "name": "WAS"
       },
-      "wins": 0,
-      "losses": 0
+      "wins": 4,
+      "losses": 6
     }
   ],
   "seeds": [
@@ -485,11 +485,11 @@
       "seed": 1,
       "standing": {
         "team": {
-          "code": "DET",
-          "name": "DET"
+          "code": "LAL",
+          "name": "LAL"
         },
-        "wins": 1,
-        "losses": 0
+        "wins": 9,
+        "losses": 2
       }
     },
     {
@@ -499,8 +499,8 @@
           "code": "SAS",
           "name": "SAS"
         },
-        "wins": 0,
-        "losses": 1
+        "wins": 8,
+        "losses": 2
       }
     },
     {
@@ -510,118 +510,118 @@
           "code": "BOS",
           "name": "BOS"
         },
-        "wins": 0,
-        "losses": 1
+        "wins": 8,
+        "losses": 2
       }
     },
     {
       "seed": 4,
       "standing": {
         "team": {
-          "code": "DEN",
-          "name": "DEN"
+          "code": "HOU",
+          "name": "HOU"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 7,
+        "losses": 3
       }
     },
     {
       "seed": 5,
       "standing": {
         "team": {
-          "code": "LAL",
-          "name": "LAL"
+          "code": "GSW",
+          "name": "GSW"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 7,
+        "losses": 3
       }
     },
     {
       "seed": 6,
       "standing": {
         "team": {
-          "code": "NYK",
-          "name": "NYK"
+          "code": "DET",
+          "name": "DET"
         },
-        "wins": 0,
-        "losses": 1
+        "wins": 6,
+        "losses": 3
       }
     },
     {
       "seed": 7,
       "standing": {
         "team": {
-          "code": "ATL",
-          "name": "ATL"
+          "code": "POR",
+          "name": "POR"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 6,
+        "losses": 3
       }
     },
     {
       "seed": 8,
       "standing": {
         "team": {
-          "code": "TOR",
-          "name": "TOR"
+          "code": "ATL",
+          "name": "ATL"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 7,
+        "losses": 4
       }
     },
     {
       "seed": 9,
       "standing": {
         "team": {
-          "code": "CHA",
-          "name": "CHA"
+          "code": "PHX",
+          "name": "PHX"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 3,
+        "losses": 5
       }
     },
     {
       "seed": 10,
       "standing": {
         "team": {
-          "code": "PHX",
-          "name": "PHX"
+          "code": "DEN",
+          "name": "DEN"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 5,
+        "losses": 3
       }
     },
     {
       "seed": 11,
       "standing": {
         "team": {
-          "code": "HOU",
-          "name": "HOU"
+          "code": "BKN",
+          "name": "BKN"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 2,
+        "losses": 8
       }
     },
     {
       "seed": 12,
       "standing": {
         "team": {
-          "code": "NOP",
-          "name": "NOP"
+          "code": "MEM",
+          "name": "MEM"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 6,
+        "losses": 3
       }
     },
     {
       "seed": 13,
       "standing": {
         "team": {
-          "code": "POR",
-          "name": "POR"
+          "code": "NYK",
+          "name": "NYK"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 5,
+        "losses": 4
       }
     },
     {
@@ -631,8 +631,8 @@
           "code": "WAS",
           "name": "WAS"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 4,
+        "losses": 6
       }
     },
     {
@@ -642,19 +642,19 @@
           "code": "CLE",
           "name": "CLE"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 5,
+        "losses": 5
       }
     },
     {
       "seed": 16,
       "standing": {
         "team": {
-          "code": "BKN",
-          "name": "BKN"
+          "code": "NOP",
+          "name": "NOP"
         },
-        "wins": 0,
-        "losses": 0
+        "wins": 4,
+        "losses": 6
       }
     }
   ],
@@ -1140,22 +1140,6 @@
       "note": null
     },
     {
-      "id": "401910134",
-      "away": {
-        "code": "LAC",
-        "name": "LAC"
-      },
-      "home": {
-        "code": "MIA",
-        "name": "MIA"
-      },
-      "startTime": "2026-12-19T00:00:00Z",
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "note": null
-    },
-    {
       "id": "401910135",
       "away": {
         "code": "NYK",
@@ -1164,6 +1148,22 @@
       "home": {
         "code": "WAS",
         "name": "WAS"
+      },
+      "startTime": "2026-12-19T00:00:00Z",
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "note": null
+    },
+    {
+      "id": "401910139",
+      "away": {
+        "code": "GSW",
+        "name": "GSW"
+      },
+      "home": {
+        "code": "TOR",
+        "name": "TOR"
       },
       "startTime": "2026-12-19T00:00:00Z",
       "status": "scheduled",
@@ -1220,16 +1220,16 @@
       "note": null
     },
     {
-      "id": "401910139",
+      "id": "401910134",
       "away": {
-        "code": "GSW",
-        "name": "GSW"
+        "code": "LAC",
+        "name": "LAC"
       },
       "home": {
-        "code": "TOR",
-        "name": "TOR"
+        "code": "MIA",
+        "name": "MIA"
       },
-      "startTime": "2026-12-19T00:30:00Z",
+      "startTime": "2026-12-19T01:00:00Z",
       "status": "scheduled",
       "awayScore": null,
       "homeScore": null,
@@ -1540,9 +1540,7 @@
       "note": null
     }
   ],
-  "flags": [
-    "SEEDS_PROVISIONAL (records as of build time; reseed Monday)"
-  ],
+  "flags": [],
   "ok": true,
   "outcome": "contest"
 }
